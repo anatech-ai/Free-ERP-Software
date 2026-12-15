@@ -1,2 +1,2 @@
 # Free-ERP-Software
-Free OpenSource Software For all Industry including Mobile appp 
+Free OpenSource ERP Software For all Industry including Mobile appp 
